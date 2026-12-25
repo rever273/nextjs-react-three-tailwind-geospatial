@@ -6,7 +6,7 @@ Built with Next.js (App Router), React, TypeScript, Tailwind CSS, Three.js / Rea
 
 **Live demo (temporary):** https://corvane-geospatial-demo.vercel.app/
 
-[![Scrolling through the Corvane Geospatial website: point cloud, services and 3D viewer](docs/preview.webp)](https://corvane-geospatial-demo.vercel.app/)
+[![Scrolling through the whole Corvane Geospatial website, from the point cloud to the map](docs/preview.webp)](https://corvane-geospatial-demo.vercel.app/)
 
 ![Corvane Geospatial — screenshot 1](public/assets/screenshot1.png)
 
